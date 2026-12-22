@@ -1,0 +1,18 @@
+( hand-written example in the style of a CAM drill file: 3 holes )
+G94 G21 G90
+G00 S10000
+G00 Z5.0 ( retract )
+M3 ( spindle on )
+G04 P1.0
+G00 X2 Y3
+G01 Z-1.8 F100
+G00 Z5.0
+X12.5Y3
+G1 Z-1.8
+G00 Z5.0
+X12.5Y20
+G1 Z-1.8
+G00 Z5.0
+M5 ( spindle off )
+M9
+M2
